@@ -115,28 +115,6 @@
     }
   },
   {
-    "titulo": "Dublin Transport Authority Act 2008",
-    "autor": "Irish Statute Book",
-    "ano": 2008,
-    "url_pdf": "https://www.irishstatutebook.ie/eli/2008/act/25/enacted/en/print.html",
-    "resumo": "Legislação de transporte utilizada para fornecer contexto sobre infraestrutura viária e competências do transporte local, servindo de base para o RAG em dúvidas sobre áreas de circulação.",
-    "data_insercao": "2026-08-31T21:56:00.000Z",
-    "status": "Pendente",
-    "embedding_status": "pending",
-    "metadata": {
-      "tema": [
-        "legislacao",
-        "transporte"
-      ],
-      "nivel": "avancado",
-      "idioma": "en",
-      "contexto_educacional": "formacao_profissional",
-      "tipo_documento": "norma",
-      "fonte": "irishstatutebook.ie",
-      "licenca": "open_access"
-    }
-  },
-  {
     "titulo": "Cycle to Work Scheme Overview",
     "autor": "Revenue Commissioners Ireland",
     "ano": 2026,
@@ -160,33 +138,10 @@
     }
   },
   {
-    "titulo": "Tabela Oficial de Preços - Bike House",
-    "autor": "Equipe Bike House",
-    "ano": 2026,
-    "url_pdf": "https://raw.githubusercontent.com/Luiz-gust/AgenteIA/main/pdfs/TABELADEPRE%C3%87OS.xlsx",
-    "resumo": "Planilha oficial com custos de manutenção, preços de aluguel e venda de bicicletas. O agente utilizará este documento primordial para fornecer orçamentos rápidos aos clientes.",
-    "data_insercao": "2026-08-31T21:56:00.000Z",
-    "status": "Pendente",
-    "embedding_status": "pending",
-    "metadata": {
-      "tema": [
-        "precos",
-        "aluguel",
-        "venda"
-      ],
-      "nivel": "basico",
-      "idioma": "pt",
-      "contexto_educacional": "formacao_profissional",
-      "tipo_documento": "relatorio",
-      "fonte": "github.com",
-      "licenca": "open_access"
-    }
-  },
-  {
     "titulo": "Guia Básico de Operação - E-Bike House",
     "autor": "Equipe Bike House",
     "ano": 2026,
-    "url_pdf": "https://raw.githubusercontent.com/Luiz-gust/AgenteIA/main/pdfs/basicoebikehouse.docx",
+    "url_pdf": "https://raw.githubusercontent.com/Luiz-gust/AgenteIA/main/pdfs/basicoebikehouse.pdf",
     "resumo": "Documento interno da loja com instruções essenciais para clientes iniciantes no uso de bicicletas elétricas, permitindo respostas didáticas sobre como operar a bike alugada.",
     "data_insercao": "2026-08-31T21:56:00.000Z",
     "status": "Pendente",
@@ -363,29 +318,6 @@
       "contexto_educacional": "formacao_profissional",
       "tipo_documento": "guia",
       "fonte": "schwalbe.com",
-      "licenca": "open_access"
-    }
-  },
-  {
-    "titulo": "Rules of the Road",
-    "autor": "Road Safety Authority (RSA)",
-    "ano": 2025,
-    "url_pdf": "https://raw.githubusercontent.com/Luiz-gust/AgenteIA/f8117877d41020ec0f4b895ab079dfd8173922f4/pdfs/RuleOfTheRoad.pdf",
-    "resumo": "Cópia estática do manual oficial com as regras de trânsito da Irlanda. Serve como base de conhecimento definitiva para o agente orientar ciclistas sobre como circular legalmente no país.",
-    "data_insercao": "2026-08-31T19:40:00.000Z",
-    "status": "Pendente",
-    "embedding_status": "pending",
-    "metadata": {
-      "tema": [
-        "legislacao",
-        "transito",
-        "seguranca"
-      ],
-      "nivel": "intermediario",
-      "idioma": "en",
-      "contexto_educacional": "formacao_profissional",
-      "tipo_documento": "norma",
-      "fonte": "github.com",
       "licenca": "open_access"
     }
   },
