@@ -1,0 +1,16 @@
+Service_ID,Category,Service_Name,Description,Estimated_Time,Price_EUR,Parts_Included,Department_ID
+SRV-001,Manutenção Preventiva,Revisão Básica de Segurança,"Regulagem de freios, marchas, aperto de parafusos críticos, calibragem e lubrificação da corrente.",1 hora,49.00,Não,DEPT-03
+SRV-002,Manutenção Preventiva,Revisão Completa E-Bike (Bronze/Gold),Revisão mecânica total + atualização de firmware + leitura de saúde da bateria e limpeza.,2 a 3 horas,95.00,Não,DEPT-03
+SRV-003,Manutenção Preventiva,Revisão Sazonal Inverno/Chuva,"Tratamento anticorrosão, verificação de vedações elétricas externas, pastilhas e pneus.","1,5 horas",69.00,Não,DEPT-03
+SRV-004,Manutenção Corretiva,Alinhamento e Regulagem de Câmbio/Corrente,"Ajuste fino de gancheira, cabo, indexação de marchas e tensão da corrente ou correia.",45 min,35.00,Não,DEPT-03
+SRV-005,Manutenção Corretiva,Sangria de Freio Hidráulico (por freio),"Substituição do fluido mineral/DOT, remoção de ar e alinhamento de pinça.",45 min,39.00,Fluido incluído,DEPT-03
+SRV-006,Manutenção Corretiva,Reparo de Pneu Furado (Roda Comum),Troca de câmara de ar ou reparo tubeless e inspeção interna do pneu.,30 min,25.00,Câmara padrão incluída,DEPT-03
+SRV-007,Manutenção Corretiva,Reparo de Pneu Furado (Roda com Motor de Cubo / Cargo),"Remoção segura de roda com fiação ou eixo reforçado, troca de câmara e recalibragem.",45–60 min,42.00,Câmara padrão incluída,DEPT-03
+SRV-008,Diagnóstico Técnico,Diagnóstico Eletrônico Bosch / Shimano / Yamaha,"Leitura de códigos de erro via software oficial, teste de sensores e relatório de ciclos da bateria.",45 min,45.00,Não,DEPT-03
+SRV-009,Diagnóstico Técnico,Avaliação de Capacidade Real da Bateria,Teste controlado de descarga e análise de degradação de células em bancada autorizada.,24 horas,55.00,Não,DEPT-03
+SRV-010,Substituição de Componentes,Troca de Pastilhas de Freio (por roda),Substituição das pastilhas gastas e limpeza do disco rotor.,30 min,32.00,Pastilhas básicas incluídas,DEPT-03
+SRV-011,Substituição de Componentes,Troca de Corrente e Cassete E-Bike,Substituição de transmissão reforçada para torque de e-bike.,1 hora,115.00,Peças incluídas (linha padrão),DEPT-03
+SRV-012,Substituição de Componentes,Substituição de Pneu Antifuro (ex: Schwalbe Marathon),Troca de pneu de alta resistência e alinhamento de roda.,40 min,68.00,1 pneu incluído,DEPT-03
+SRV-013,Serviços Especializados em Sistemas Elétricos,Substituição/Reparo de Chicote e Sensor de Velocidade,"Troca de sensor magnético, cabo de display ou conector do motor com teste de vedação.","1,5 horas",75.00,Mão de obra (peça à parte),DEPT-03
+SRV-014,Serviços Especializados em Sistemas Elétricos,Substituição de Display ou Controle de Guidão,Instalação e pareamento de novo display/comando no sistema Smart/CAN.,1 hora,60.00,Mão de obra (peça à parte),DEPT-03
+SRV-015,Serviços Especializados em Sistemas Elétricos,Inspeção / Substituição de Motor Central (sob orçamento),"Desmontagem técnica do conjunto motriz, envio para garantia ou substituição oficial.",3–7 dias úteis,120.00,Mão de obra (motor à parte ou garantia),DEPT-03

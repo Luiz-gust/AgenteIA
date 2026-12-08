@@ -1,0 +1,15 @@
+Product_ID,SKU_Store,Location,Qty_Available,Sizes_In_Stock,Colors_In_Stock,Restock_Lead_Time_Days,Next_Batch_Status
+EBK-001,EBH-TRK-V3,Dublin 2 Store,4,"S, M, L","Matte Black, Lithium Grey",7,Disponível imediato
+EBK-002,EBH-TRK-A7,Dublin 2 Store,1,M,Nautical Navy,10,Última unidade em loja; reposição em 10 dias
+EBK-003,EBH-CUB-K625,Dublin 2 Warehouse,5,"50cm (S), 54cm (M), 58cm (L)","Flash Grey, Lunar Grey",7,Disponível para retirada em 24h
+EBK-004,EBH-SPZ-V4,Dublin 2 Store,3,"M, L","Smoke, Cast Umber",7,Disponível imediato
+EBK-005,EBH-GAZ-C8,Dublin 2 Store,3,"49cm, 53cm, 57cm","Champion Red, Petrol Blue",10,Disponível imediato
+EBK-006,EBH-GNT-EX2,Dublin 2 Warehouse,6,"S, M, L, XL",Gunmetal Black,5,Disponível imediato
+EBK-007,EBH-HAI-T5,Dublin 2 Store,1,M (45cm),Lime/Black,14,Última unidade; novo lote em 14 dias
+EBK-008,EBH-HAI-AM2,Dublin 2 Store,2,"M, L",Blue/Cyan,14,Disponível imediato
+EBK-009,EBH-ORB-RH30,Fornecedor (Sob Encomenda),0,"S, M, L, XL (sob pedido)","Metallic Mulberry, Raw Alloy",21,Prazo estimado de 15 a 21 dias úteis após sinal
+EBK-010,EBH-RAL-MT,Dublin 2 Warehouse,7,"46cm, 51cm","Pearl White, Slate Blue",5,Disponível imediato
+EBK-011,EBH-SCT-SC20,Dublin 2 Store,4,"M, L",Dark Grey,7,Disponível imediato
+EBK-012,EBH-TRN-GSD,Dublin 2 Store,2,Tamanho Único (150–195 cm),"Beetle Blue, Satin Black",10,Disponível imediato
+EBK-013,EBH-BRM-EC,Dublin 2 Store,4,"Mid Handlebar, High Handlebar","Bolt Blue Lacquer, Matte Black",7,Disponível imediato
+EBK-014,EBH-RM-L75,Dublin 2 Store,1,Tamanho Único,Coal Grey,21,1 unidade em exposição/venda; configurações customizadas levam 21 dias

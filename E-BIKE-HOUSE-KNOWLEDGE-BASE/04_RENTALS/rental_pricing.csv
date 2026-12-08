@@ -1,0 +1,9 @@
+Product_ID,Fleet_Qty,Hourly_Rate_EUR,Daily_Rate_EUR,Weekly_Rate_EUR,Monthly_Rate_EUR,Security_Deposit_EUR,Included_Items,Rental_Availability
+EBK-001,4,15.00,49.00,220.00,650.00,250.00,"Capacete, cadeado U-Lock, carregador e suporte de celular",Available
+EBK-003,3,18.00,59.00,260.00,760.00,300.00,"Capacete, cadeado U-Lock, 1 alforje impermeável e carregador",Available
+EBK-005,3,18.00,55.00,245.00,720.00,300.00,"Capacete, trava de quadro + corrente, carregador",Available
+EBK-006,4,15.00,49.00,220.00,650.00,250.00,"Capacete, cadeado U-Lock e carregador",Available
+EBK-008,2,25.00,79.00,350.00,990.00,450.00,"Capacete MTB, kit reparo de pneu e carregador",Limited (Reserva prévia obrigatória)
+EBK-010,5,12.00,39.00,175.00,520.00,200.00,"Capacete, cadeado U-Lock e carregador",Available
+EBK-012,2,22.00,69.00,310.00,890.00,400.00,"Capacete, corrente reforçada Abus e carregador (cadeira infantil opcional +€10/dia)",Limited (Reserva prévia obrigatória)
+EBK-013,3,16.00,49.00,220.00,650.00,300.00,"Capacete, bolsa frontal da bateria e carregador",Available
