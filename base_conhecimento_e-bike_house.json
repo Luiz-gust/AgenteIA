@@ -3,7 +3,7 @@
     "titulo": "Road Traffic and Roads Act 2023",
     "autor": "Irish Statute Book",
     "ano": 2023,
-    "url_pdf": "https://www.irishstatutebook.ie/eli/2023/act/14/enacted/en/print.html?printonload=true",
+    "url_pdf": "https://raw.githubusercontent.com/Luiz-gust/AgenteIA/main/pdfs/Regulated%20Professions%20(Health%20and%20Social%20Care)%20(Amendment)%20Act%202023.pdf",
     "resumo": "Legislação oficial irlandesa que define as regras e a legalidade do uso de e-bikes e scooters nas vias públicas, essencial para o agente orientar sobre limites legais.",
     "data_insercao": "2026-08-31T21:56:00.000Z",
     "status": "Pendente",
@@ -26,7 +26,7 @@
     "titulo": "Road Traffic Act 2024",
     "autor": "Irish Statute Book",
     "ano": 2024,
-    "url_pdf": "https://www.irishstatutebook.ie/eli/2024/act/10/enacted/en/print.html",
+    "url_pdf": "https://raw.githubusercontent.com/Luiz-gust/AgenteIA/main/pdfs/RoadTraffic.pdf",
     "resumo": "Atualização das leis de trânsito na Irlanda, utilizada pelo agente para garantir que as orientações de circulação dadas aos ciclistas estejam de acordo com as normas mais recentes.",
     "data_insercao": "2026-08-31T21:56:00.000Z",
     "status": "Pendente",
@@ -49,7 +49,7 @@
     "titulo": "Cycle Safety Booklet",
     "autor": "Road Safety Authority (RSA)",
     "ano": 2024,
-    "url_pdf": "https://www.rsa.ie/docs/default-source/road-safety/cyclists/cycle-safety.pdf?sfvrsn=827fdc75_2",
+    "url_pdf": "https://raw.githubusercontent.com/Luiz-gust/AgenteIA/main/pdfs/cycle-safety.pdf",
     "resumo": "Guia oficial da Autoridade de Segurança Viária da Irlanda sobre boas práticas para ciclistas urbanos, útil para o agente orientar clientes inexperientes sobre segurança.",
     "data_insercao": "2026-08-31T21:56:00.000Z",
     "status": "Pendente",
@@ -69,56 +69,10 @@
     }
   },
   {
-    "titulo": "Powered Personal Transportation Regulations",
-    "autor": "Road Safety Authority (RSA)",
-    "ano": 2025,
-    "url_pdf": "https://www.rsa.ie/road-safety/road-users/special-purpose-vehicles/powered-personal-transportation",
-    "resumo": "Página de diretrizes para transporte pessoal motorizado e e-bikes. Ajuda o agente a esclarecer se uma bicicleta precisa ou não de seguro/licença na Irlanda.",
-    "data_insercao": "2026-08-31T21:56:00.000Z",
-    "status": "Pendente",
-    "embedding_status": "pending",
-    "metadata": {
-      "tema": [
-        "ebike",
-        "regras",
-        "transito"
-      ],
-      "nivel": "intermediario",
-      "idioma": "en",
-      "contexto_educacional": "formacao_profissional",
-      "tipo_documento": "manual",
-      "fonte": "rsa.ie",
-      "licenca": "open_access"
-    }
-  },
-  {
-    "titulo": "Electric Bike Laws in Ireland: The Essential 2026 Legal Guide",
-    "autor": "Cycle Centre",
-    "ano": 2026,
-    "url_pdf": "https://www.cyclecentre.com/electric-bike-laws-in-ireland-the-essential-2026-legal-guide/",
-    "resumo": "Artigo focado nas regulamentações de 2026 para bicicletas elétricas na Irlanda, permitindo que a IA tire dúvidas práticas sobre potência do motor e obrigatoriedade de capacetes.",
-    "data_insercao": "2026-08-31T21:56:00.000Z",
-    "status": "Pendente",
-    "embedding_status": "pending",
-    "metadata": {
-      "tema": [
-        "ebike",
-        "legislacao",
-        "guia"
-      ],
-      "nivel": "basico",
-      "idioma": "en",
-      "contexto_educacional": "formacao_profissional",
-      "tipo_documento": "artigo",
-      "fonte": "cyclecentre.com",
-      "licenca": "open_access"
-    }
-  },
-  {
     "titulo": "Cycle to Work Scheme Overview",
     "autor": "Revenue Commissioners Ireland",
     "ano": 2026,
-    "url_pdf": "https://www.revenue.ie/en/jobs-and-pensions/taxation-of-employer-benefits/cycle-to-work-scheme.aspx",
+    "url_pdf": "https://raw.githubusercontent.com/Luiz-gust/AgenteIA/blob/main/pdfs/Cycle%20to%20Work%20Scheme.pdf",
     "resumo": "Orientações oficiais do governo irlandês sobre o benefício fiscal Cycle to Work. O agente utilizará este link para instruir clientes que desejam comprar bicicletas através de descontos do empregador.",
     "data_insercao": "2026-08-31T21:56:00.000Z",
     "status": "Pendente",
